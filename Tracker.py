@@ -135,8 +135,7 @@ except FileNotFoundError:
     bots = set()
 bots |= SEED_BOTS
 
-if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
-    notify("Tracker v5 online (test run). Insider check: " + ("ON" if HKEY else "OFF - no key"))
+print("Tracker v5 online. Insider check: " + ("ON" if HKEY else "OFF - no key"))
 
 seen, pools = set(), []
 for p in get(BASE + "/new_pools?page=1")["data"]:
