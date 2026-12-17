@@ -16,3 +16,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-17 21:15,CRIMELESS / SOL,PASS,181,1.7,10,53,0,-4,time stop,355,0,clean
 2026-12-17 21:46,KATAKANA / SOL,PASS,125,2.4,7,101,0,-4,time stop,356,0,clean
 2026-12-17 22:03,ARIANNA / SOL,PASS,189,1.6,5,215,0,-4,time stop,378,1,clean
+2026-12-17 22:32,SHADOW / SOL,PASS,27,2.0,7,3,0,-18,time stop,33,0,clean
