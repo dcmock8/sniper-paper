@@ -14,3 +14,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-17 16:32,danueila / SOL,PASS,165,1.8,4,277,0,-4,time stop,385,1,clean
 2026-12-17 20:46,SI / SOL,PASS,184,1.6,5,147,0,-4,time stop,371,1,clean
 2026-12-17 21:15,CRIMELESS / SOL,PASS,181,1.7,10,53,0,-4,time stop,355,0,clean
+2026-12-17 21:46,KATAKANA / SOL,PASS,125,2.4,7,101,0,-4,time stop,356,0,clean
