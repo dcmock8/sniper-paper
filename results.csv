@@ -28,3 +28,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-18 12:02,POPMEW / GOOGLx,PASS,101,3.0,4,-13,54,35,time stop,24,0,clean
 2026-12-18 12:46,Arlo / SOL,WATCH,21,2.6,21,-8,0,-7,time stop,34,2,clean
 2026-12-18 15:16,Solana / SOL,WATCH,16,2.2,15,11,0,-10,time stop,34,0,clean
+2026-12-18 16:01,MYTHOS / SOL,PASS,160,1.9,8,475,0,-4,time stop,410,3,clean
