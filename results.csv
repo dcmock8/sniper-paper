@@ -23,3 +23,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-18 00:47,BIGFOOT / SOL,WATCH,19,2.5,21,-2,0,-6,time stop,30,1,clean
 2026-12-18 01:04,EDGEPAD / SOL,PASS,104,2.9,19,170,0,-4,time stop,406,0,clean
 2026-12-18 01:21,QEPE2 / SOL,PASS,33,1.4,11,36,0,-31,time stop,39,0,not checked
+2026-12-18 03:16,offboarding / SOL,PASS,37,4.7,24,-35,8,4,time stop,30,1,clean
