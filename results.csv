@@ -34,3 +34,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-18 17:49,MICHAEL / PUMP,WATCH,18,1.8,9,-16,0,-13,time stop,1566513,0,clean
 2026-12-18 18:31,Rattle / SOL,PASS,203,1.5,7,370,0,-4,time stop,370,2,clean
 2026-12-18 19:01,MQM / SOL,INSIDER,157,1.9,8,144,0,-4,time stop,379,1,4 buyers share a funder
+2026-12-18 19:17,AURL / SOL,PASS,30,1.7,16,-1,0,-4,time stop,35,4,clean
