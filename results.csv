@@ -32,3 +32,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-18 17:16,ANTT / SOL,PASS,150,2.0,11,154,0,-4,time stop,380,3,clean
 2026-12-18 17:32,ONLYUP / SOL,PASS,199,1.5,13,346,0,-4,time stop,347,3,clean
 2026-12-18 17:49,MICHAEL / PUMP,WATCH,18,1.8,9,-16,0,-13,time stop,1566513,0,clean
+2026-12-18 18:31,Rattle / SOL,PASS,203,1.5,7,370,0,-4,time stop,370,2,clean
