@@ -29,3 +29,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-18 12:46,Arlo / SOL,WATCH,21,2.6,21,-8,0,-7,time stop,34,2,clean
 2026-12-18 15:16,Solana / SOL,WATCH,16,2.2,15,11,0,-10,time stop,34,0,clean
 2026-12-18 16:01,MYTHOS / SOL,PASS,160,1.9,8,475,0,-4,time stop,410,3,clean
+2026-12-18 17:16,ANTT / SOL,PASS,150,2.0,11,154,0,-4,time stop,380,3,clean
