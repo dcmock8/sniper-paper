@@ -40,3 +40,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-18 23:19,AFK / USDC,PASS,60,2.5,6,56,0,-16,time stop,6313,0,not checked
 2026-12-18 23:46,Polly / SOL,PASS,159,1.9,7,222,0,-4,time stop,380,0,clean
 2026-12-19 00:32,BEAD / SPCX,PASS,82,2.9,7,25,0,-23,time stop,27,0,clean
+2026-12-19 08:31,SATOSHI / WBTC,PASS,63,2.3,8,2,0,-39,time stop,0,0,clean
