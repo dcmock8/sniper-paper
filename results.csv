@@ -54,3 +54,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-20 03:32,elf / SOL,PASS,34,2.1,15,28,25,21,time stop,0,2,clean
 2026-12-20 03:49,JEW / SOL,PASS,28,1.6,16,30,7,3,time stop,42,1,clean
 2026-12-20 04:47,BOB / SOL,PASS,35,2.0,14,-7,112,72,time stop,35,2,clean
+2026-12-20 06:00,CrazyFrog / SOL,WATCH,24,1.9,13,-4,0,-4,time stop,34,0,not checked
