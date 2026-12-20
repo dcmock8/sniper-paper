@@ -57,3 +57,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-20 06:00,CrazyFrog / SOL,WATCH,24,1.9,13,-4,0,-4,time stop,34,0,not checked
 2026-12-20 16:57,Unwrap / SOL,PASS,103,2.4,7,3,5,-57,stop 376s,64,4,clean
 2026-12-20 18:32,:( / SOL,PASS,29,2.1,14,15,0,-6,time stop,42,0,clean
+2026-12-20 19:01,BAS / SOL,PASS,213,1.4,8,174,0,-4,time stop,397,1,clean
