@@ -51,3 +51,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-19 22:17,OPENAI / OPENAI,WATCH,15,3.8,17,3,0,-9,time stop,2,0,not checked
 2026-12-19 23:31,WENTHEN / SOL,PASS,113,2.7,8,598,0,-4,time stop,402,0,clean
 2026-12-20 02:46,FARTCOIN / WBTC,INSIDER,65,2.1,18,0,0,-33,time stop,0,2,3 buyers share a funder
+2026-12-20 03:32,elf / SOL,PASS,34,2.1,15,28,25,21,time stop,0,2,clean
