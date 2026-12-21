@@ -63,3 +63,5 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-20 23:22,SUX / SixM,PASS,54,2.4,6,161,333,238,3x 45s,16688439,1,clean
 2026-12-21 03:32,6Dash / SOL,PASS,29,2.3,28,-21,0,-12,time stop,31,0,not checked
 2026-12-21 05:32,NS / SOL,WATCH,18,2.0,17,-15,0,-4,time stop,33,2,clean
+2026-12-21 06:02,BETKOIN / WBTC,PASS,117,2.6,12,235,0,-4,time stop,1,0,clean
+2026-12-21 06:02,MINT / PUMP,PASS,36,2.8,14,9,0,-6,time stop,1276774,0,not checked
