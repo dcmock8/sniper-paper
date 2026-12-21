@@ -65,3 +65,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-21 05:32,NS / SOL,WATCH,18,2.0,17,-15,0,-4,time stop,33,2,clean
 2026-12-21 06:02,BETKOIN / WBTC,PASS,117,2.6,12,235,0,-4,time stop,1,0,clean
 2026-12-21 06:02,MINT / PUMP,PASS,36,2.8,14,9,0,-6,time stop,1276774,0,not checked
+2026-12-21 08:31,Pickchy / WBTC,PASS,105,2.6,11,42,34,10,time stop,0,0,not checked
