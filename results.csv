@@ -80,3 +80,5 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-22 16:47,Ducky / ANT,PASS,29,2.0,12,-28,0,-7,time stop,25,0,clean
 2026-12-22 16:47,bTrader / SOL,PASS,184,1.6,6,103,0,-4,time stop,393,1,clean
 2026-12-22 18:16,CRSE / SOL,PASS,169,1.8,3,-36,0,-16,time stop,66,0,not checked
+2026-12-22 18:47,Anthropic / SOL,PASS,52,1.5,17,71,0,-4,time stop,67,0,clean
+2026-12-22 18:47,BUILDMAS / SOL,PASS,27,2.0,19,52,10,-8,time stop,48,1,clean
