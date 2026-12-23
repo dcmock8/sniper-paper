@@ -85,3 +85,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-22 19:04,SHARE / SOL,PASS,89,1.5,16,14,0,-4,time stop,399,2,clean
 2026-12-22 19:21,CTO / ANT,PASS,38,2.4,20,19,3,-13,time stop,28,0,clean
 2026-12-22 19:38,RI / SOL,PASS,181,1.5,2,222,0,-4,time stop,384,2,clean
+2026-12-23 01:17,YELPE / ZEC,PASS,137,2.2,8,177,65,61,time stop,18,0,clean
