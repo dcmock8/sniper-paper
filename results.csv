@@ -90,3 +90,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-23 01:50,RELAY / SOL,INSIDER,16,2.2,12,-23,0,-4,time stop,29,0,3 buyers share a funder
 2026-12-23 06:32,DESKPAD / SOL,WATCH,21,1.7,13,8,0,-11,time stop,39,2,clean
 2026-12-23 07:16,LONELEGEND / SOL,WATCH,18,3.8,17,53,86,82,time stop,52,0,clean
+2026-12-23 11:01,ROKKO / SOL,INSIDER,190,1.2,7,34,6,2,time stop,358,10,10/10 fresh wallets
