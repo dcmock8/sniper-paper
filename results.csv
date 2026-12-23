@@ -94,3 +94,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-23 15:31,TripleP / PUMP,PASS,55,2.0,21,49,18,-19,time stop,1958346,2,clean
 2026-12-23 16:17,SPROUT / SOL,PASS,175,1.7,9,305,0,-4,time stop,373,1,clean
 2026-12-23 16:46,Curiosity / SOL,PASS,183,1.6,6,217,0,-4,time stop,371,1,clean
+2026-12-23 17:31,Clawd / SOL,INSIDER,151,2.0,8,325,0,-4,time stop,365,5,5/10 fresh wallets
