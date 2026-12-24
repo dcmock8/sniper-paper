@@ -100,3 +100,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-24 02:16,AI / ANT,PASS,44,2.7,20,24,0,-15,time stop,27,0,clean
 2026-12-24 11:47,IRON / ZEC,PASS,96,3.1,18,29,0,-57,stop 15s,22,0,not checked
 2026-12-24 11:47,PR / SOL,PASS,42,1.8,11,6,0,-4,time stop,53,1,clean
+2026-12-24 19:16,ZPAY / ZEC,PASS,43,2.4,14,26,94,72,time stop,8,1,clean
