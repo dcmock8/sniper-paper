@@ -97,3 +97,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-23 17:31,Clawd / SOL,INSIDER,151,2.0,8,325,0,-4,time stop,365,5,5/10 fresh wallets
 2026-12-23 23:16,Ula / SOL,PASS,122,2.5,7,97,38,-59,stop 588s,237,0,clean
 2026-12-23 23:46,GPRO / SOL,PASS,32,2.0,21,2,0,-4,time stop,29,0,not checked
+2026-12-24 02:16,AI / ANT,PASS,44,2.7,20,24,0,-15,time stop,27,0,clean
