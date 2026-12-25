@@ -107,3 +107,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-25 15:22,POOLED / PUMP,WATCH,21,1.5,14,7,0,-42,stop 75s,1607989,0,not checked
 2026-12-25 16:31,WLCCC / SOL,WATCH,22,1.0,14,201,0,-4,time stop,56,0,not checked
 2026-12-25 20:46,Lungmas / SOL,PASS,93,1.9,15,369,0,-4,time stop,353,0,not checked
+2026-12-25 23:02,t3os / SOL,PASS,139,2.2,8,656,22,18,time stop,369,1,clean
