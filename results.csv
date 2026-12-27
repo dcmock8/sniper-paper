@@ -118,3 +118,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-27 02:06,QRT / PUMP,PASS,92,3.3,7,21,0,-67,stop 15s,3178255,1,clean
 2026-12-27 10:46,Alon / PUMP,PASS,35,2.4,15,-18,5,-3,time stop,1072180,0,clean
 2026-12-27 15:31,BITCOIN / WBTC,PASS,63,2.6,6,-4,0,-10,time stop,0,0,clean
+2026-12-27 19:01,tacocat / SOL,PASS,96,3.1,5,1296,0,-4,time stop,384,0,clean
