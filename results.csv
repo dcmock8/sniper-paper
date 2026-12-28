@@ -122,3 +122,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-28 03:03,ECASH2 / WBTC,PASS,118,2.5,9,148,57,-6,time stop,0,0,clean
 2026-12-28 04:31,VECT / SOL,PASS,104,1.8,16,452,0,-10,time stop,317,0,not checked
 2026-12-28 10:16,Carlos / WWIII,PASS,34,2.1,16,-37,0,-25,time stop,66693829,0,not checked
+2026-12-28 10:32,VTEST2 / SOL,PASS,152,2.0,2,509,0,-4,time stop,376,0,clean
