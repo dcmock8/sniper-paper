@@ -133,3 +133,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-29 13:30,LeRobot / NVDAx,PASS,36,2.7,14,-31,0,-15,time stop,24,0,clean
 2026-12-29 15:31,BRYPTO / SOL,PASS,194,1.5,5,321,0,-4,time stop,366,0,clean
 2026-12-29 19:01,金狗 / SOL,PASS,175,1.6,16,353,0,-4,time stop,344,3,clean
+2026-12-29 23:47,ARTIFICIAL / OPENAI,WATCH,16,2.3,18,-7,0,-10,time stop,2,0,not checked
