@@ -126,3 +126,5 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-28 12:16,Recorder / SOL,WATCH,22,3.5,23,0,0,-4,time stop,31,0,clean
 2026-12-28 14:16,SCEX / SOL,PASS,95,1.7,16,440,0,-8,time stop,311,0,not checked
 2026-12-29 00:01,NEARIFY / wNEAR,PASS,108,2.6,5,-43,29,0,time stop,2046,0,not checked
+2026-12-29 02:16,fun / SOL,PASS,99,3.0,5,622,0,-4,time stop,397,0,clean
+2026-12-29 02:16,ENERGEXIS / SOL,PASS,63,4.8,7,109,0,-82,stop 241s,154,0,not checked
