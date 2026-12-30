@@ -137,3 +137,5 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-30 00:55,MAI / AI,PASS,138,2.2,7,174,0,-48,stop 211s,96512754,0,not checked
 2026-12-30 01:32,BALL / SOL,PASS,29,1.6,25,17,0,-15,time stop,294,0,not checked
 2026-12-30 01:32,BALL / SOL,PASS,29,1.8,25,16,0,-15,time stop,294,0,not checked
+2026-12-30 03:18,PS3S / WBTC,PASS,55,3.2,13,371,0,-4,time stop,1,0,clean
+2026-12-30 03:18,PS3 / WBTC,PASS,89,3.4,18,528,0,-4,time stop,1,0,clean
