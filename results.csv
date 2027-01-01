@@ -146,3 +146,4 @@ time_utc,token,verdict,buyers,trades_per_buyer,top_pct,runup_pct,peak_pct,net_pc
 2026-12-30 22:31,ALEXIS / AMZNx,PASS,32,2.3,25,-22,0,-16,time stop,13,0,not checked
 2026-12-31 04:17,LUCKY / YUTO,PASS,123,2.4,6,74,149,92,time stop,29970357,0,not checked
 2026-12-31 22:00,VPAD / SOL,PASS,36,2.1,23,11,5,1,time stop,51,0,clean
+2027-01-01 00:47,RENZO / SOL,PASS,189,1.6,9,121,0,-4,time stop,362,1,clean
